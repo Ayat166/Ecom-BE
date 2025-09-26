@@ -1,0 +1,43 @@
+## .NET ##
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.docstates
+*.nvuser
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet packages
+**/*.nupkg
+.nuget/
+packages/
+
+# Visual Studio files
+.vs/
+*.swp
+*~
+
+# Rider IDE
+.idea/
+
+# MSTest test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Local user-specific files
+*.csproj.user
